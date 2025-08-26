@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MongoDB vs SQL Database Comparison</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Slide 1: Title Slide -->
+        <div class="slide active">
+            <h1>MongoDB vs SQL Databases</h1>
+            <div style="text-align: center; margin-top: 50px;">
+                <div style="display: flex; justify-content: space-around; align-items: center;">
+                    <div>
+                        <h2 style="color: #4CAF50; border: none; padding: 0;">MongoDB</h2>
+                        <p style="font-size: 1.3em; color: #666;">Document-Based NoSQL</p>
+                    </div>
+                    <div style="font-size: 3em; color: #e74c3c;">VS</div>
+                    <div>
+                        <h2 style="color: #FF9800; border: none; padding: 0;">SQL Databases</h2>
+                        <p style="font-size: 1.3em; color: #666;">Relational Database Management</p>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight" style="margin-top: 50px;">
+                <h3 style="margin: 0; color: #2c3e50;">Comprehensive Comparison</h3>
+                <p style="margin: 10px 0 0 0;">Exploring the differences, advantages, and use cases of NoSQL vs Traditional SQL databases</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: What is MongoDB? -->
+        <div class="slide">
+            <h1>MongoDB - NoSQL Database</h1>
+            
+            <h2>What is MongoDB?</h2>
+            <p>MongoDB is a document-oriented NoSQL database that stores data in flexible, JSON-like documents called BSON (Binary JSON).</p>
+            
+            <h2>Key Characteristics</h2>
+            <ul>
+                <li><strong>Document-Based:</strong> Data stored as documents in collections</li>
+                <li><strong>Schema-Flexible:</strong> No predefined schema required</li>
+                <li><strong>Horizontally Scalable:</strong> Built for distributed computing</li>
+                <li><strong>JSON-Like Structure:</strong> Natural fit for modern applications</li>
+            </ul>
+
+            <h2>Core Functionalities</h2>
+            <div class="comparison-grid">
+                <div>
+                    <h3>Data Storage</h3>
+                    <ul>
+                        <li>Collections (similar to tables)</li>
+                        <li>Documents (similar to rows)</li>
+                        <li>Fields (similar to columns)</li>
+                        <li>Nested objects and arrays</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Key Features</h3>
+                    <ul>
+                        <li>Dynamic schema</li>
+                        <li>Built-in replication</li>
+                        <li>Automatic sharding</li>
+                        <li>Rich query language</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="code-block">
+{
+  "_id": "507f1f77bcf86cd799439011",
+  "name": "John Doe",
+  "email": "john@example.com",
+  "addresses": [
+    { "type": "home", "city": "New York" },
+    { "type": "work", "city": "Boston" }
+  ]
+}
+            </div>
+        </div>
+
+        <!-- Slide 3: What are SQL Databases? -->
+        <div class="slide">
+            <h1>SQL Databases - Relational Model</h1>
+            
+            <h2>What are SQL Databases?</h2>
+            <p>SQL databases are relational database management systems (RDBMS) that store data in structured tables with predefined schemas and relationships.</p>
+            
+            <h2>Key Characteristics</h2>
+            <ul>
+                <li><strong>Table-Based:</strong> Data organized in rows and columns</li>
+                <li><strong>Fixed Schema:</strong> Predefined structure and data types</li>
+                <li><strong>ACID Compliance:</strong> Atomicity, Consistency, Isolation, Durability</li>
+                <li><strong>Mature Ecosystem:</strong> Decades of development and optimization</li>
+            </ul>
+
+            <h2>Core Functionalities</h2>
+            <div class="comparison-grid">
+                <div>
+                    <h3>Data Structure</h3>
+                    <ul>
+                        <li>Tables with rows and columns</li>
+                        <li>Primary and foreign keys</li>
+                        <li>Normalized data structure</li>
+                        <li>Referential integrity</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Key Features</h3>
+                    <ul>
+                        <li>SQL query language</li>
+                        <li>Transactions and rollbacks</li>
+                        <li>Complex joins and relationships</li>
+                        <li>Data consistency guarantees</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="code-block">
+CREATE TABLE users (
+  id INT PRIMARY KEY,
+  name VARCHAR(100),
+  email VARCHAR(100)
+);
+
+INSERT INTO users VALUES 
+(1, 'John Doe', 'john@example.com');
+
+SELECT * FROM users WHERE id = 1;
+            </div>
+        </div>
+
+        <!-- Slide 4: Detailed Comparison -->
+        <div class="slide">
+            <h1>MongoDB vs SQL - Feature Comparison</h1>
+            
+            <table class="feature-table">
+                <tr>
+                    <th>Aspect</th>
+                    <th>MongoDB</th>
+                    <th>SQL Databases</th>
+                </tr>
+                <tr>
+                    <td><strong>Data Model</strong></td>
+                    <td>Document-oriented, flexible schema</td>
+                    <td>Relational, fixed schema</td>
+                </tr>
+                <tr>
+                    <td><strong>Query Language</strong></td>
+                    <td>MongoDB Query Language (MQL)</td>
+                    <td>Structured Query Language (SQL)</td>
+                </tr>
+                <tr>
+                    <td><strong>Scalability</strong></td>
+                    <td>Horizontal scaling (sharding)</td>
+                    <td>Primarily vertical scaling</td>
+                </tr>
+                <tr>
+                    <td><strong>Transactions</strong></td>
+                    <td>Multi-document ACID (MongoDB 4.0+)</td>
+                    <td>Full ACID compliance</td>
+                </tr>
+                <tr>
+                    <td><strong>Schema Changes</strong></td>
+                    <td>Dynamic, no migration needed</td>
+                    <td>Requires schema migration</td>
+                </tr>
+                <tr>
+                    <td><strong>Learning Curve</strong></td>
+                    <td>Moderate, familiar for developers</td>
+                    <td>Well-established, standardized</td>
+                </tr>
+                <tr>
+                    <td><strong>Performance</strong></td>
+                    <td>Fast for read-heavy operations</td>
+                    <td>Optimized for complex queries</td>
+                </tr>
+                <tr>
+                    <td><strong>Data Consistency</strong></td>
+                    <td>Eventually consistent (configurable)</td>
+                    <td>Strong consistency</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Slide 5: When to Use Which -->
+        <div class="slide">
+            <h1>When to Use MongoDB vs SQL</h1>
+            
+            <div class="comparison-grid">
+                <div class="comparison-card mongodb-card">
+                    <h2 style="color: #4CAF50; border: none; margin-bottom: 20px;">Choose MongoDB When:</h2>
+                    <ul>
+                        <li><strong>Rapid Development:</strong> Prototyping and agile development</li>
+                        <li><strong>Unstructured Data:</strong> Varying document structures</li>
+                        <li><strong>Horizontal Scaling:</strong> Need to handle massive datasets</li>
+                        <li><strong>Real-time Analytics:</strong> Big data and IoT applications</li>
+                        <li><strong>Content Management:</strong> Blogs, catalogs, user profiles</li>
+                        <li><strong>Geographic Data:</strong> Location-based applications</li>
+                    </ul>
+                    
+                    <h3 style="color: #4CAF50;">Best Use Cases:</h3>
+                    <ul>
+                        <li>Social media platforms</li>
+                        <li>E-commerce product catalogs</li>
+                        <li>Mobile applications</li>
+                        <li>Real-time web applications</li>
+                    </ul>
+                </div>
+
+                <div class="comparison-card sql-card">
+                    <h2 style="color: #FF9800; border: none; margin-bottom: 20px;">Choose SQL When:</h2>
+                    <ul>
+                        <li><strong>Complex Relationships:</strong> Multi-table joins and relationships</li>
+                        <li><strong>ACID Requirements:</strong> Financial transactions, banking</li>
+                        <li><strong>Structured Data:</strong> Well-defined, stable data models</li>
+                        <li><strong>Reporting & Analytics:</strong> Complex queries and reporting</li>
+                        <li><strong>Legacy Systems:</strong> Existing SQL infrastructure</li>
+                        <li><strong>Data Integrity:</strong> Critical consistency requirements</li>
+                    </ul>
+                    
+                    <h3 style="color: #FF9800;">Best Use Cases:</h3>
+                    <ul>
+                        <li>Banking and financial systems</li>
+                        <li>Enterprise resource planning (ERP)</li>
+                        <li>Customer relationship management (CRM)</li>
+                        <li>Traditional web applications</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="highlight">
+                <h3>Key Takeaway</h3>
+                <p>The choice between MongoDB and SQL databases depends on your specific requirements: data structure, scalability needs, consistency requirements, and development team expertise. Both have their strengths and are suitable for different scenarios.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-counter">
+        <span id="current-slide">1</span> / 5
+    </div>
+
+    <div class="navigation">
+        <button class="nav-btn" id="prev-btn" onclick="previousSlide()" disabled>← Previous</button>
+        <button class="nav-btn" id="next-btn" onclick="nextSlide()">Next →</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
